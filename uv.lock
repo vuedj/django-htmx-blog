@@ -39,7 +39,7 @@ dependencies = [
 requires-dist = [
     { name = "asgiref", specifier = ">=3.8.1" },
     { name = "django", specifier = ">=5.1.4" },
-    { name = "sqlparse", specifier = ">=0.5.3" },
+    { name = "sqlparse", specifier = ">=0.6.1" },
 ]
 
 [[package]]
